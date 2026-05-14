@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.miui.securitycenter">
+
+    <application
+        android:label="MiuiSecurityCenter"
+        android:persistent="true">
+        <meta-data
+            android:name="com.xiaomi.security.xsof.service.version"
+            android:value="3" />
+
+        <service
+            android:name=".SafetyDetectService"
+            android:exported="true"
+            android:process=":xsof">
+            <intent-filter>
+                <action android:name="com.xiaomi.security.xsof.SAFETY_DETECT_SERVICE" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>
